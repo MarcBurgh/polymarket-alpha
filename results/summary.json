@@ -1,0 +1,31 @@
+{
+  "universe": {
+    "markets_with_hypothesis_tags": 115343,
+    "markets_after_causal_liquidity_filter": 19317,
+    "market_minutes": 7505756,
+    "markets_per_tag": {
+      "ai": 125,
+      "crypto": 13594,
+      "economy": 1083,
+      "fed": 139,
+      "geopolitics": 2657,
+      "politics": 4553
+    }
+  },
+  "funnel_core": {
+    "relations_tested": 100,
+    "pass_train": 47,
+    "pass_validation": 8,
+    "chance_upper_bound": 23.5
+  },
+  "funnel_extended": {
+    "relations_tested": 274,
+    "pass_train": 128,
+    "pass_validation": 38,
+    "chance_upper_bound": 64.0
+  },
+  "mean_abs_ic_core": {
+    "train": 0.02449922589546953,
+    "validation": 0.01650947430687888
+  }
+}

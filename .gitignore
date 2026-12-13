@@ -1,0 +1,21 @@
+# Data: large and not redistributable (see README, "Data access")
+data/
+*.sqlite3
+*.sqlite3-*
+*.pkl
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local environment and secrets
+.env
+.env.*
+*.key
+.venv/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
